@@ -2,7 +2,7 @@
 
 A simple Python project that uses your webcam to **detect your hand** and **count how many fingers are raised** in real time.
 
-https://github.com/yourusername/fingerdetection
+https://github.com/Antonio-Lucian-Popa/Finger-Count
 
 ---
 
